@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Movenis — Curiosity, made useful</title>
+  <desc id="desc">A blue liquid glass banner for the Movenis independent software studio.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f8ff"/>
+      <stop offset=".42" stop-color="#b9def5"/>
+      <stop offset="1" stop-color="#5b91bc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#92c5e6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".82"/>
+      <stop offset=".45" stop-color="#eaf8ff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#285f8c" stop-opacity=".22"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#163c57" flood-opacity=".28"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="34" fill="url(#sky)"/>
+  <rect width="1200" height="360" rx="34" fill="url(#glow)"/>
+  <circle cx="1060" cy="88" r="170" fill="#e9f8ff" opacity=".34" filter="url(#soft)"/>
+  <circle cx="1015" cy="330" r="205" fill="#164c77" opacity=".2" filter="url(#soft)"/>
+  <g filter="url(#shadow)" transform="translate(882 45) rotate(-14 132 132)">
+    <rect x="18" y="18" width="228" height="228" rx="72" fill="url(#glass)" stroke="#fff" stroke-opacity=".78" stroke-width="3"/>
+    <path d="M72 172V89c0-13 10-23 23-23h9c10 0 18 5 22 14l29 60 29-60c4-9 12-14 22-14h8c13 0 23 10 23 23v83" fill="none" stroke="#173f5c" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" opacity=".86"/>
+    <path d="M44 70c35-41 101-56 157-25" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".6"/>
+  </g>
+  <g fill="#12344d">
+    <text x="82" y="122" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="650" letter-spacing="5">MOVENIS</text>
+    <text x="76" y="214" font-family="ui-serif, Georgia, serif" font-size="68" font-weight="500" letter-spacing="-3">Curiosity, made useful.</text>
+    <text x="80" y="267" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" opacity=".72">Independent software studio · AI · technology · the web</text>
+  </g>
+</svg>
