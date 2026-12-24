@@ -24,7 +24,7 @@ I’m drawn to the space between *“what if?”* and *“it works.”* I explor
 
 ## Selected work
 
-### [Head to Tail](https://github.com/harrisonk0/head-to-tail)
+### [Head to Tail](https://github.com/harrisonk0/head-to-tail) <img src="./assets/head-to-tail-logo.png" width="34" height="34" alt="Head to Tail app logo" align="middle">
 
 A native Headscale VPN client for iPhone, iPad and Mac. Switch profiles as you move between Wi-Fi networks, check your connection and keep your tailnet close at hand.
 
