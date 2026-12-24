@@ -24,26 +24,41 @@ I’m drawn to the space between *“what if?”* and *“it works.”* I explor
 
 ## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center">
-        <img src="./assets/bb-logo.png" alt="The Boys’ Brigade" height="74">
-      </p>
-      <h3 align="center"><a href="https://github.com/harrisonk0/BB-Manager">BB Manager</a></h3>
-      <p>A mobile-friendly home for Boys’ Brigade members, weekly marks and section settings. Less time juggling information; more time for the people it’s for.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>Member management</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center">
-        <img src="./assets/tour-de-france-logo.svg" alt="Tour de France" height="74">
-      </p>
-      <h3 align="center"><a href="https://github.com/harrisonk0/tdf-cli">TDF CLI</a></h3>
-      <p>The Tour de France from the terminal: stage results, live tracking, rider data and race narrative, with an MCP interface for AI tools.</p>
-      <p><code>Python</code> <code>Race data</code> <code>MCP</code></p>
-    </td>
-  </tr>
-</table>
+### [Head to Tail](https://github.com/harrisonk0/head-to-tail)
+
+A native Headscale VPN client for iPhone, iPad and Mac. Switch profiles as you move between Wi-Fi networks, check your connection and keep your tailnet close at hand.
+
+`SwiftUI` · `Headscale`
+
+### [Coverarr](https://github.com/harrisonk0/Coverarr)
+
+A Jellyfin plugin that fills in missing artwork and descriptions as you browse, without rewriting your library metadata. First release is a preview for Jellyfin 12.4.
+
+`Jellyfin` · `C#`
+
+### [BB Manager](https://github.com/harrisonk0/BB-Manager)
+
+A mobile-friendly home for Boys' Brigade members, weekly marks and section settings. Less time juggling information; more time for the people it's for.
+
+`React` · `TypeScript`
+
+### [Classroom for Mac](https://github.com/harrisonk0/classroom-rs)
+
+An unofficial Google Classroom client for Apple silicon, built in Rust. Start with the demo to browse sample classes and deadlines without signing in.
+
+`Rust` · `Demo available`
+
+### [ZapFast Echo](https://github.com/harrisonk0/zapfast-echo)
+
+A TECHO5 add-on that brings the ZapFast WhatsApp client to the second-gen Echo Show 5, with a touch keyboard and offline spelling suggestions.
+
+`TECHO5` · `Echo Show 5`
+
+### [TDF CLI](https://github.com/harrisonk0/tdf-cli)
+
+A terminal companion for the 2026 Tour de France — stage results, rider data, race commentary and live tracking.
+
+`Python` · `Race data`
 
 ## What I’m exploring
 
